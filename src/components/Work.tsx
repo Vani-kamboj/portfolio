@@ -51,6 +51,7 @@ const projects: Project[] = [
     image:
       "https://raw.githubusercontent.com/Vani-kamboj/Microsoft-Fabric-Temperature-Analytics/main/Temperature_MS_Fabric.png",
     mediaFit: "contain",
+    link: "https://github.com/Vani-kamboj/Microsoft-Fabric-Temperature-Analytics",
   },
   {
     title: "Insurance Analysis",
@@ -62,6 +63,7 @@ const projects: Project[] = [
     image:
       "https://raw.githubusercontent.com/Vani-kamboj/Microsoft-Fabric-Insurance-Project/main/Insurance.png",
     mediaFit: "contain",
+    link: "https://github.com/Vani-kamboj/Microsoft-Fabric-Insurance-Project",
   }
 ];
 
@@ -186,6 +188,9 @@ const Work = () => {
   }, [isTransitionEnabled]);
 
   const handlePointerDown = useCallback((event: React.PointerEvent<HTMLDivElement>) => {
+    const target = event.target as HTMLElement | null;
+    // Don't start swipe capture when clicking interactive elements.
+    if (target?.closest("a, button")) return;
     if (event.pointerType === "mouse" && event.button !== 0) return;
     swipeStartXRef.current = event.clientX;
     swipeDeltaXRef.current = 0;
@@ -327,6 +332,17 @@ const Work = () => {
     <div className="carousel-description">
       <p>{project.description}</p>
     </div>
+  )} 
+  {project.link && (
+    <a 
+      href={project.link} 
+      target="_blank" 
+      rel="noopener noreferrer" 
+      className="carousel-link"
+      onClick={(e) => e.stopPropagation()}
+    >
+      View on GitHub
+    </a>
   )}
                         </div>
                       </div>
