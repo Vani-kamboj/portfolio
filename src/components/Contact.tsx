@@ -14,12 +14,6 @@ const Contact = () => {
                   vaanikamboj12@gmail.com
                 </a>
               </p>
-              <h4>Phone</h4>
-              <p>
-                <a href="tel:+91-6398162450" data-cursor="disable">
-                  +91 63981 62450
-                </a>
-              </p>
               <h4>Education</h4>
               <p>
                 Post-Graduation Program in Data Science

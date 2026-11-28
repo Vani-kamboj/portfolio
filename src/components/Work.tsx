@@ -27,7 +27,7 @@ const projects: Project[] = [
     description: 
       "Designed end-to-end ETL pipelines in Microsoft Fabric to ingest, clean, and model large-scale government datasets, surfaced through interactive Power BI dashboards.", 
     image:
-      "https://raw.githubusercontent.com/Vani-kamboj/Vani-Kamboj.portfolio.github.io/main/GOI.png",
+      "https://raw.githubusercontent.com/Vani-kamboj/portfolio/main/MCA%20Image.png",
     mediaFit: "contain",
   },
   {
@@ -38,7 +38,7 @@ const projects: Project[] = [
     description: 
       "Built an interactive Power BI dashboard to monitor Dabur's revenue trends, product performance, and profitability — with DAX-driven KPIs enabling 30% faster business decisions.", 
     image:
-      "https://raw.githubusercontent.com/Vani-kamboj/Vani-Kamboj.portfolio.github.io/main/dabur.png",
+      "https://raw.githubusercontent.com/Vani-kamboj/portfolio/main/Dabur%20(2).png",
     mediaFit: "contain",
   },
   {
@@ -49,7 +49,7 @@ const projects: Project[] = [
     description: 
       "Pulled raw temperature data from an API using Python Notebook, stored it in a Fabric Lakehouse, and moved it into the Warehouse through automated pipelines, where SQL tables were already structured and ready. Final insights surfaced through real-time Power BI dashboards with automated email alerts via Data Activator.", 
     image:
-      "https://raw.githubusercontent.com/Vani-kamboj/Vani-Kamboj.portfolio.github.io/main/Temperature.png",
+      "https://raw.githubusercontent.com/Vani-kamboj/Microsoft-Fabric-Temperature-Analytics/main/Temperature_MS_Fabric.png",
     mediaFit: "contain",
   },
   {
@@ -60,7 +60,7 @@ const projects: Project[] = [
       description: 
       "Started as a standalone Power BI solution with Salesforce as the data source and later re-engineered on Microsoft Fabric. Built end-to-end pipelines moving data from Lakehouse into the Warehouse, structured SQL tables, and delivered a fully automated insurance analytics dashboard.", 
     image:
-      "https://raw.githubusercontent.com/Vani-kamboj/Vani-Kamboj.portfolio.github.io/main/Insurance.png",
+      "https://raw.githubusercontent.com/Vani-kamboj/Microsoft-Fabric-Insurance-Project/main/Insurance.png",
     mediaFit: "contain",
   }
 ];

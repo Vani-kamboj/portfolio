@@ -3,7 +3,7 @@ import "./styles/Loading.css";
 import { useLoading } from "../context/LoadingProvider";
 
 import Marquee from "react-fast-marquee";
-import logo from "../assets/logo.svg";
+import logo from "../assets/log.png";
 
 const Loading = ({ percent }: { percent: number }) => {
   const { setIsLoading } = useLoading();

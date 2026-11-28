@@ -118,7 +118,7 @@ const TechStack = () => {
 
   return (
     <section className="techstack" aria-labelledby="techstack-heading">
-      <h2 id="techstack-heading">Tech Stack</h2>
+      <h2 id="techstack-">Tech Stack</h2>
 
       <div className="techstack-marquee-wrap">
         {rows.map((row, rowIndex) => (
